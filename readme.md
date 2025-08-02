@@ -19,6 +19,7 @@ This vibe coded project provides an AI/ML/GenAI Mentor Chatbot built with Gradio
 Alternatively, you can use the public Colab link:
 
 [Open in Google Colab](https://colab.research.google.com/drive/1ARotfMTrLOnZEVhAkys69O5NuknUWrNJ?usp=sharing)
+> Also add gemini api key in secrets
 
 ## Usage
 
